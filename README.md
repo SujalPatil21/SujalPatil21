@@ -1,8 +1,5 @@
 <div align="center">
-
-<img src="assets/identity.gif" alt="Ichigo animation transitioning into Sujal's profile portrait through an orange energy blast and pixel-by-pixel reveal" width="560" />
-
-# Sujal Patil
+<img src="assets/zangetsu-reference-intro.gif" alt="Zangetsu blade animation with Sujal Patil name reveal" width="900" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF914D&center=true&vCenter=true&width=540&lines=Backend+Developer;Java+%2B+Spring+Boot;Building+Scalable+Systems;Solving+Problems%2C+One+Commit+at+a+Time" alt="Backend developer, Java and Spring Boot" />
 
@@ -10,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF914D)](https://www.linkedin.com/in/sujalbpatil21)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF914D)](https://leetcode.com/u/SujalPatil21/)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF914D)](mailto:sujalpatil21@gmail.com)
-
 </div>
 
 ---
