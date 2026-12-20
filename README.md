@@ -82,7 +82,9 @@
 
 ## Problem Solving
 
-[![LeetCode statistics](https://leetcard.jacoblin.cool/SujalPatil21?theme=dark&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com/u/SujalPatil21/)
+<a href="https://leetcode.com/u/SujalPatil21/">
+  <img src="https://leetcard.jacoblin.cool/SujalPatil21?theme=dark&font=JetBrains%20Mono&ext=heatmap&colors=0D1117,161B22,FF9958,F0F3F6,E85D25,FF914D,FFC078,FF6633" alt="LeetCode Statistics" />
+</a>
 
 </div>
 
