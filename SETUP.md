@@ -9,10 +9,10 @@
 4. Check the changes, then commit and push:
    ```sh
    git add README.md assets/ scripts/ .github/workflows/github-city.yml
-   git commit -m "Redesign profile with animated header and contribution city"
+   git commit -m "Update animated profile and toolbox"
    git push
    ```
 5. On GitHub, open Actions → Update GitHub City → Run workflow. If GitHub requests workflow enablement, enable it first. It will run every day at 00:00 IST, and also on demand.
 6. The included city and language radar already use a public-data snapshot from December 2026, so they display before the first workflow run. The city script uses the GraphQL contribution calendar; the language radar uses public, non-fork, non-archived repos' primary languages. Neither uses invented skill scores.
 7. The animation is a local, looping GIF. To change your portrait later, replace assets/identity.gif. The original Ichigo GIF is included.
-8. The typing animation, tool icons and LeetCode stats use third-party image services; if a service becomes unavailable its image can temporarily fail. The header and both activity visuals are committed local assets.
+8. The typing animation, tool icons and LeetCode stats use third-party image services; if a service becomes unavailable its image can temporarily fail. The two animated cards, custom toolbox tiles and both activity visuals are committed local assets.
