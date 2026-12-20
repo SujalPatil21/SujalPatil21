@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="assets/character-sheet.gif" width="900" alt="The Developer: Sujal Patil, B.Tech CSE; class: backend developer; main weapon: Java and Spring Boot; special ability: problem solving; training: machine learning and deep learning; mission: build meaningful systems." />
+<img src="assets/character-sheet.gif?v=2" width="900" alt="The Developer: Sujal Patil; class: backend developer; main weapon: Java and Spring Boot; special ability: problem solving; training: machine learning and deep learning; mission: build meaningful systems." />
 
 </div>
 
